@@ -1,4 +1,8 @@
-### Projects
+## Hi, I'm Anna
+
+I'm a data analyst at [10Web](https://10web.io) in Yerevan, and I spend about half my time on data engineering. I build ETL jobs that pull data from APIs, SQL models in Dataform on BigQuery, and Superset and Evidence dashboards that management and product teams use every week. I have a B.S. in Data Science from the American University of Armenia (GPA 3.81) and I'm now doing an M.S. in Management and Analytics there.
+
+### Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -10,8 +14,12 @@
 | [A/B Testing Toolkit](https://github.com/annaminasyann/AB_Testing_Toolkit) | Planning and analysis for experiments: power, SRM checks, CUPED, sequential testing and segment results. | Python |
 | [Weather API ETL](https://github.com/annaminasyann/Weather_API_ETL) | Incremental API ingestion with retries, validation, idempotent upserts and data quality checks. | Python, pydantic, DuckDB |
 
-### Coursework projects
+From my coursework: [survival analysis and CLV](https://github.com/annaminasyann/Survival_Analysis), [Bass diffusion forecasting](https://github.com/annaminasyann/Bass_Diffusion_Model_Insta360), [multi-armed bandits for A/B testing](https://github.com/annaminasyann/Multi_Armed_Bandit_AB_Testing) and a [reinforcement learning project](https://github.com/annaminasyann/RL-Project).
 
-[Survival analysis and CLV](https://github.com/annaminasyann/Survival_Analysis) · [Bass diffusion forecasting](https://github.com/annaminasyann/Bass_Diffusion_Model_Insta360) · [Multi-armed bandits for A/B testing](https://github.com/annaminasyann/Multi_Armed_Bandit_AB_Testing) · [Reinforcement learning](https://github.com/annaminasyann/RL-Project)
+### Tools
+
+SQL, Python (pandas, scikit-learn), BigQuery, Dataform, dbt, Superset, Evidence, Git, Docker, R
+
+### Contact
 
 [LinkedIn](https://www.linkedin.com/in/anna-minasyan-5b822422b/) · annaminasyan396@gmail.com
