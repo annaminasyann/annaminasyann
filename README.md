@@ -1,6 +1,6 @@
 ## Hi, I'm Anna
 
-I'm a data analyst at [10Web](https://10web.io) in Yerevan, and I spend about half my time on data engineering. I build ETL jobs that pull data from APIs, SQL models in Dataform on BigQuery, and Superset and Evidence dashboards that management and product teams use every week. I have a B.S. in Data Science from the American University of Armenia (GPA 3.81) and I'm now doing an M.S. in Management and Analytics there.
+I'm a data analyst at [10Web](https://10web.io) in Yerevan. Most of my day is spent in databases: I write SQL in BigQuery, build reports and dashboards in Superset and Evidence, and analyze customers, funnels and A/B tests so management and product teams know what is happening and what to do next. I also build the data behind the reports, from SQL models in Dataform to ETL jobs that pull data from APIs. I have a B.S. in Data Science from the American University of Armenia (GPA 3.81) and I'm now doing an M.S. in Management and Analytics there.
 
 ### Featured projects
 
